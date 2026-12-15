@@ -1,10 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title description">
-<title id="title">JARVIS внутри ExoGo</title><desc id="description">Иллюстрация: JARVIS открывает поиск на Ozon по запросу о клавиатуре до пяти тысяч рублей.</desc>
-<defs><linearGradient id="bg" x2="100%" y2="100%"><stop stop-color="#f8f6f1"/><stop offset="1" stop-color="#eee8dd"/></linearGradient><radialGradient id="orb" cx="30%" cy="25%" r="80%"><stop stop-color="#c5d6e8"/><stop offset=".62" stop-color="#6784a4"/><stop offset="1" stop-color="#243b55"/></radialGradient><clipPath id="globe"><circle cx="224" cy="159" r="63"/></clipPath></defs>
-<rect x="1" y="1" width="1198" height="318" rx="18" fill="url(#bg)" stroke="#d7ccbc"/>
-<g fill="none" stroke="#cec0ad"><circle cx="224" cy="159" r="98"/><circle cx="224" cy="159" r="126"/><path d="M66 159h316M224 22v274"/></g>
-<circle cx="224" cy="159" r="63" fill="url(#orb)"/>
-<g clip-path="url(#globe)" fill="none" stroke="#eaf3ff" opacity=".58"><path d="M154 131c51 31 88-38 140-5M155 145c61 37 96-38 142-2M151 161c56 37 90-36 150 1M150 177c62 33 93-36 148 2M155 192c53 26 94-24 139 4"/></g>
-<circle cx="288" cy="86" r="4" fill="#806746"/>
-<g font-family="Arial, Helvetica, sans-serif"><text x="426" y="71" font-size="16" font-weight="700" letter-spacing="3.3" fill="#665747">JARVIS В EXOGO</text><text x="423" y="129" font-size="40" font-weight="700" letter-spacing="-.5" fill="#26221e">Попроси обычными словами</text><rect x="423" y="160" width="716" height="66" rx="15" fill="#fffdf8" stroke="#cfc2ae"/><text x="449" y="202" font-size="25" fill="#322b22">Найди клавиатуру до 5 000 ₽ на Ozon</text><path d="M1080 193h30m-11-11 11 11-11 11" fill="none" stroke="#806746" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><text x="425" y="262" font-size="21" fill="#665747">Откроет поиск на сайте и передаст лимит цены.</text></g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="258" viewBox="0 0 1200 258" role="img" aria-labelledby="t">
+<title id="t">JARVIS</title>
+<defs><linearGradient id="paper" x2="100%" y2="100%"><stop stop-color="#faf8f3"/><stop offset="1" stop-color="#eee5d7"/></linearGradient><radialGradient id="orb" cx="35%" cy="24%" r="80%"><stop stop-color="#c5d6e8"/><stop offset=".58" stop-color="#6f89a6"/><stop offset="1" stop-color="#263b54"/></radialGradient><clipPath id="sphere"><circle cx="925" cy="129" r="59"/></clipPath></defs>
+<rect x="1" y="1" width="1198" height="256" rx="18" fill="url(#paper)" stroke="#d7ccbc"/>
+<g fill="none" stroke="#cec0ad"><circle cx="925" cy="129" r="86"/><circle cx="925" cy="129" r="112"/><path d="M759 129h332M925 17v224"/></g><circle cx="925" cy="129" r="59" fill="url(#orb)"/>
+<g clip-path="url(#sphere)" fill="none" stroke="#eaf3ff" opacity=".62"><path d="M859 103c53 30 88-38 133-4M858 117c61 35 93-36 138-1M856 130c57 35 90-34 140 4M857 145c61 33 91-35 140 3M859 158c50 25 86-27 134 3"/></g>
+<circle cx="986" cy="69" r="3.8" fill="#806746"/><text x="77" y="160" fill="#26221e" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="89" letter-spacing="-3">JARVIS</text></svg>
