@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title description">
+<title id="title">ExoGo</title><desc id="description">Браузер Yankyzz Studio со встроенным JARVIS</desc>
+<defs><linearGradient id="paper" x2="100%" y2="100%"><stop stop-color="#fcfaf6"/><stop offset="1" stop-color="#ece4d7"/></linearGradient><clipPath id="frame"><rect x="1" y="1" width="1198" height="338" rx="18"/></clipPath></defs>
+<g clip-path="url(#frame)">
+<rect x="1" y="1" width="1198" height="338" rx="18" fill="url(#paper)"/>
+<g fill="none" stroke="#cec0ad">
+<path d="M744 170H1148M948 38V302" opacity=".65"/><circle cx="948" cy="170" r="80"/><circle cx="948" cy="170" r="115"/><ellipse cx="948" cy="170" rx="156" ry="53" transform="rotate(-23 948 170)"/>
+</g>
+<circle cx="948" cy="170" r="49" fill="#fcfaf6" stroke="#bfae97"/>
+<g fill="none" stroke="#2d2924" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"><path d="m930 150 36 40m0-40-36 40m25-40h11v11"/></g>
+<circle cx="948" cy="55" r="3" fill="#8a6e4d"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="68" y="82" font-size="17" font-weight="600" letter-spacing="3.9" fill="#6a5a49">YANKYZZ STUDIO</text>
+<text x="62" y="196" font-size="110" font-weight="700" letter-spacing="-5.5" fill="#26221e">ExoGo</text>
+<text x="69" y="253" font-size="27" fill="#574b3e">Браузер со встроенным JARVIS</text>
+</g></g><rect x="1" y="1" width="1198" height="338" rx="18" fill="none" stroke="#d7ccbc"/>
+</svg>
