@@ -1,7 +1,18 @@
-<p align="center"><img src="exogo.svg" width="100%" alt="ExoGo — браузер Yankyzz Studio со встроенным JARVIS"></p>
+<p align="center">
+  <img src="exogo.svg" width="100%" alt="ExoGo — браузер Yankyzz Studio со встроенным JARVIS">
+</p>
 
-<p align="center"><strong><a href="https://github.com/sasasikin21-create/ExoGo/releases/latest">Скачать установщик ExoGo для Windows 11 x64</a></strong></p>
+<h3 align="center"><a href="https://github.com/sasasikin21-create/ExoGo/releases/latest">↓ Скачать ExoGo</a></h3>
+<p align="center">Windows 11 x64 · установщик .exe</p>
 
-JARVIS помогает искать в интернете и работать со вкладками. Он управляет только браузером, не компьютером.
+---
 
-В релизах мы публикуем только установщик `.exe`. Автоматические архивы GitHub с названием «Source code» содержат файлы этой витрины, а не исходники браузера.
+**Свой браузер. Свой фон.** Оформляй новую вкладку: выбирай обычные и анимированные обои или загружай свои.
+
+**JARVIS под рукой.** Напиши «Открой ВКонтакте» или «Найди клавиатуру до 5 000 ₽ на Ozon». JARVIS откроет сайт или поиск внутри ExoGo. Компьютером он не управляет.
+
+**Обновления без лишних шагов.** Когда выйдет новая версия, ExoGo покажет уведомление сверху. Там можно посмотреть, что изменилось, и запустить обновление.
+
+---
+
+<sub>Yankyzz Studio · Исходники браузера закрыты. Архивы «Source code» GitHub создаёт из файлов витрины. Для установки нужен только .exe.</sub>
