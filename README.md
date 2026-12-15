@@ -2,7 +2,7 @@
 
 <h3 align="center">Браузер, который можно сделать своим</h3>
 <p align="center">Веб-браузер Yankyzz Studio для Windows 11 с локальным помощником JARVIS, своими и анимированными обоями.</p>
-<p align="center"><strong><a href="https://github.com/sasasikin21-create/ExoGo/releases/latest">↓ Скачать ExoGo для Windows 11 x64</a></strong></p>
+<p align="center"><strong><a href="https://github.com/sasasikin21-create/ExoGo/releases/latest">↓ Скачать ExoGo для Windows 11 x64</a></strong> · <a href="https://github.com/sasasikin21-create/ExoGo/releases/tag/android-v0.1.0">Android 8+ Preview</a></p>
 <p align="center"><a href="#оформление">Оформление</a> · <a href="#вкладки-поиск-и-загрузки">Вкладки и поиск</a> · <a href="#jarvis">JARVIS</a> · <a href="#установка-и-обновления">Установка</a></p>
 
 ---
@@ -61,13 +61,17 @@ JARVIS открывается в небольшом отдельном окне.
 
 Текущий установщик рассчитан на **Windows 11 x64**. Для отображения страниц используется Microsoft Edge WebView2. Расход памяти зависит от открытых сайтов, количества вкладок и того, работает ли в этот момент JARVIS. Публичных сравнительных замеров с Chrome и Яндекс Браузером пока нет.
 
+## ExoGo для Android
+
+[Первая пробная версия для Android 8 и новее](https://github.com/sasasikin21-create/ExoGo/releases/tag/android-v0.1.0) выходит отдельно от Windows. В ней есть адресная строка, поиск Google и навигация. Пока одна страница, без JARVIS и синхронизации с ПК. Это подписанный APK на GitHub, не выпуск в Google Play; запуск на устройстве ещё не проверяли.
+
 ## Частые вопросы
 
 **Нужен ли аккаунт YANKYZZ?** Для установки браузера и обычного поиска аккаунт YANKYZZ не нужен. Если сайт просит войти в свой аккаунт, ExoGo этого не меняет.
 
 **Нужен ли интернет?** Для загрузки сайтов, поиска, обновлений и первой загрузки модели JARVIS нужен интернет. Сама модель для разбора фраз работает на ПК.
 
-**Почему в релизе есть «Source code»?** GitHub автоматически создаёт эти архивы из файлов витрины. В них нет исходников ExoGo. Выбирай установщик `.exe`.
+**Почему в релизе есть «Source code»?** GitHub автоматически создаёт эти архивы из файлов витрины. В них нет исходников ExoGo. Для Windows выбирай установщик `.exe`; для Android нужен отдельный APK.
 
 ## Обратная связь
 
